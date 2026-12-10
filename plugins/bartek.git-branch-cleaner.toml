@@ -1,0 +1,6 @@
+repository = "https://github.com/bartekczyz/git-branch-cleaner"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/bartekczyz/git-branch-cleaner/releases/download/v0.1.0/bartek.git-branch-cleaner-0.1.0.oiplugin"
+sha256 = "d493a45343a18dde593619e3d08979527d78b12b76f390f3e0bd6c18cddb18f9"
