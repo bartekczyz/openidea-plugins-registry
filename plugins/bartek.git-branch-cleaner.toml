@@ -1,4 +1,4 @@
-repository = "https://github.com/bartekczyz/git-branch-cleaner"
+repository = "https://github.com/bartekczyz/openidea-plugins"
 
 [[versions]]
 version = "0.1.4"
